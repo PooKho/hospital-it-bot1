@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: line-bot-php
+    env: docker
+    plan: free
+    branch: main
+    rootDir: .
+    dockerfilePath: Dockerfile
